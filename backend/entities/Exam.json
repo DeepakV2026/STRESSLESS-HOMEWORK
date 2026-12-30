@@ -1,0 +1,9 @@
+{
+  "name": "Exam",
+  "fields": {
+    "groupId": "Group reference",
+    "title": "string",
+    "date": "date",
+    "createdBy": "user reference"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Homework",
+  "fields": {
+    "groupId": "Group reference",
+    "subject": "string",
+    "description": "string",
+    "dueDate": "date",
+    "createdOn": "date",
+    "heavyWork": "boolean",
+    "activeThrough": "date",
+    "completedBy": "array of user references",
+    "createdBy": "user reference"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Group",
+  "fields": {
+    "name": "string",
+    "joinCode": "string (unique)",
+    "createdBy": "user reference",
+    "createdAt": "datetime"
+  }
+}

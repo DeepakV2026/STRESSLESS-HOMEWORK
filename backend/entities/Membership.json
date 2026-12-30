@@ -1,0 +1,9 @@
+{
+  "name": "Membership",
+  "fields": {
+    "groupId": "Group reference",
+    "userId": "user reference",
+    "roleInGroup": "teacher | student",
+    "joinedAt": "datetime"
+  }
+}
